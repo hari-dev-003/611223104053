@@ -1,5 +1,5 @@
 import express from "express";
-import loggingMiddleware from "./middleware.js";
+import loggingMiddleware from "../logging-middleware/middleware.js";
 
 const app = express();
 
